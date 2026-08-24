@@ -15,6 +15,7 @@ app.get('/', (req, res) => {
 });
 
 // Connect to MongoDB and start the server
+const PORT = process.env.PORT || 5000;
 mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/thiranex-ecommerce')
     .then(() => {
         console.log('MongoDB Connected');
